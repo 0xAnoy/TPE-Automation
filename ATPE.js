@@ -1,0 +1,1 @@
+javascript:(function(){ [].forEach.call(document.querySelectorAll('input[type="radio"][value="4"]'), function(rdo){rdo.checked = true}); document.getElementById("Comment").value = "average"; document.forms[0].submit(); })();
